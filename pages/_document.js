@@ -1,4 +1,6 @@
 import { Html, Head, Main, NextScript } from 'next/document'
+import { Theme, ThemePanel } from '@radix-ui/themes';
+import { Button } from '@radix-ui/themes';
 
 export default function Document() {
   const meta = {
@@ -23,8 +25,15 @@ export default function Document() {
         <meta name="twitter:image" content={meta.image} />
       </Head>
       <body>
-        <Main />
-        <NextScript />
+        <Theme accentColor="crimson" grayColor="sand" radius="large" scaling="100%">
+        <Button>
+          fgh
+        </Button>
+
+          <Main />
+          <NextScript />
+          {/* <ThemePanel /> */}
+        </Theme>
       </body>
     </Html>
   )

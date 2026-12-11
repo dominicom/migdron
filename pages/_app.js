@@ -1,6 +1,10 @@
 import 'nextra-theme-blog/style.css'
 import Head from 'next/head'
 
+
+
+
+
 import '@radix-ui/themes/styles.css';
 import '../styles/main.scss'
 
